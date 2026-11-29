@@ -1,0 +1,30 @@
+{
+ "id": "q036",
+ "num": 36,
+ "topic": "Trains - Shinkansen long nose (prevents the tunnel boom / micro-pressure wave)",
+ "question": [
+  "WHY IS THE NOSE",
+  "SO LONG?"
+ ],
+ "options": [
+  "To push snow off the tracks",
+  "To stop a boom in tunnels",
+  "To protect the driver in a crash",
+  "To fit a bigger engine"
+ ],
+ "correct": 1,
+ "answer_full": "To stop a boom in tunnels",
+ "recap": "Japan's E5 bullet train has a nose that is 15 meters long.",
+ "explain": [
+  "When a train dives into a tunnel at high speed, it shoves the air ahead of it like a piston, and a pressure wave builds up.",
+  "That wave races through the tunnel at the speed of sound and bursts out of the far end as a loud boom. On early lines, people living 400 meters away could hear it.",
+  "A long, slender nose eases into the tunnel gradually, so the pressure rises gently and the boom is much weaker. That's why this train's nose is 15 meters long."
+ ],
+ "video": "videos/q036-longnose.mp4",
+ "clip_video": "videos/q036-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}
