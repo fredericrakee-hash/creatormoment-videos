@@ -637,8 +637,8 @@
   "video": "videos/q036-longnose.mp4",
   "quiz_post": {
    "date": "2026-12-08T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "in_progress"
+   "metricool_uuid": "5827704567140140003",
+   "status": "scheduled"
   },
   "answer_video": "videos/q036-answer.mp4",
   "answer_post": {
