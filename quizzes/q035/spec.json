@@ -1,0 +1,30 @@
+{
+ "id": "q035",
+ "num": 35,
+ "topic": "Aviation - engine chevrons (sawtooth nozzle edge makes the jet quieter)",
+ "question": [
+  "WHY THE SAWTOOTH",
+  "EDGE ON THE ENGINE?"
+ ],
+ "options": [
+  "To make it lighter",
+  "To cool the engine down",
+  "To make it quieter",
+  "To stop ice from forming"
+ ],
+ "correct": 2,
+ "answer_full": "To make it quieter – the teeth are called chevrons",
+ "recap": "Some jet engines have a sawtooth edge at the back, like the blade of a saw.",
+ "explain": [
+  "Behind the engine, the exhaust shoots out much faster than the air around it. Where the fast jet meets the slow air, it churns violently, and that churning is a big part of the roar you hear.",
+  "The pointed teeth, called chevrons, stir small swirls into the edge of the jet, so the fast and slow air blend together more smoothly.",
+  "That softens the roar, especially the deep rumble. NASA developed them in the 1990s, and today they help planes like the Boeing 787 and 747-8 sound quieter around airports."
+ ],
+ "video": "videos/q035-chevrons.mp4",
+ "clip_video": "videos/q035-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}
