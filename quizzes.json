@@ -619,8 +619,8 @@
   "video": "videos/q035-chevrons.mp4",
   "quiz_post": {
    "date": "2026-12-07T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "in_progress"
+   "metricool_uuid": "6621600620640749972",
+   "status": "scheduled"
   },
   "answer_video": "videos/q035-answer.mp4",
   "answer_post": {
