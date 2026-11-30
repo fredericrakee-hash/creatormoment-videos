@@ -655,8 +655,8 @@
   "video": "videos/q037-contrails.mp4",
   "quiz_post": {
    "date": "2026-12-09T14:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-2178717174246061870",
+   "status": "scheduled"
   },
   "answer_video": "videos/q037-answer.mp4",
   "answer_post": {
