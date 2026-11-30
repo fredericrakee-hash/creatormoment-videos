@@ -673,8 +673,8 @@
   "video": "videos/q038-aborttower.mp4",
   "quiz_post": {
    "date": "2026-12-09T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "2059992204227399249",
+   "status": "scheduled"
   },
   "answer_video": "videos/q038-answer.mp4",
   "answer_post": {
