@@ -664,5 +664,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q038",
+  "num": 38,
+  "topic": "Space - Orion launch abort tower (pulls the crew capsule away from a failing rocket)",
+  "correct": "A",
+  "video": "videos/q038-aborttower.mp4",
+  "quiz_post": {
+   "date": "2026-12-09T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q038-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-10T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

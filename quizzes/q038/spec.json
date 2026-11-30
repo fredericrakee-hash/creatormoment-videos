@@ -1,0 +1,30 @@
+{
+ "id": "q038",
+ "num": 38,
+ "topic": "Space - Orion launch abort tower (pulls the crew capsule away from a failing rocket)",
+ "question": [
+  "WHAT IS THIS",
+  "TOWER FOR?"
+ ],
+ "options": [
+  "To pull the crew to safety",
+  "To steer the rocket",
+  "To protect it from lightning",
+  "An antenna for the Moon"
+ ],
+ "correct": 0,
+ "answer_full": "To pull the crew to safety – it's the launch abort system",
+ "recap": "At the very top of NASA's Moon rocket sits a pointed tower, about 13 meters tall.",
+ "explain": [
+  "It's called the launch abort system. If something goes wrong with the rocket, it can fire within milliseconds.",
+  "Its main motor rips the capsule off the rocket with 400,000 pounds of thrust, speeding it up to around 500 miles per hour in about two seconds.",
+  "A second motor steers the capsule clear, then parachutes bring it down. On a normal flight, only a small motor fires, to throw the tower away."
+ ],
+ "video": "videos/q038-aborttower.mp4",
+ "clip_video": "videos/q038-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}
