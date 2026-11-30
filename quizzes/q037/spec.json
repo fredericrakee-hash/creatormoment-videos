@@ -1,0 +1,30 @@
+{
+ "id": "q037",
+ "num": 37,
+ "topic": "Aviation - contrails (the white lines behind jets are ice crystals)",
+ "question": [
+  "WHAT ARE THESE",
+  "LINES MADE OF?"
+ ],
+ "options": [
+  "Smoke from the burning fuel",
+  "Fuel leaking from the wings",
+  "Used air from the cabin",
+  "Tiny ice crystals"
+ ],
+ "correct": 3,
+ "answer_full": "Tiny ice crystals – they're called contrails",
+ "recap": "Airliners at cruising altitude often leave long white lines behind their engines.",
+ "explain": [
+  "When jet fuel burns, it turns mostly into carbon dioxide and water vapor. More than a quarter of it is water.",
+  "Up at cruising altitude, the air is often colder than minus forty degrees. The vapor condenses on tiny soot particles and freezes into ice almost instantly, a short distance behind the engine.",
+  "In dry air, the ice disappears within seconds. In very humid air, the trail can last for hours and spread into thin clouds. These are contrails, short for condensation trails."
+ ],
+ "video": "videos/q037-contrails.mp4",
+ "clip_video": "videos/q037-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}

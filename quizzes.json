@@ -646,5 +646,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q037",
+  "num": 37,
+  "topic": "Aviation - contrails (the white lines behind jets are ice crystals)",
+  "correct": "D",
+  "video": "videos/q037-contrails.mp4",
+  "quiz_post": {
+   "date": "2026-12-09T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q037-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-10T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
