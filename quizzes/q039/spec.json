@@ -1,0 +1,30 @@
+{
+ "id": "q039",
+ "num": 39,
+ "topic": "Ships - LNG carrier Moss tanks (giant domes hold natural gas chilled to a liquid at -162 C)",
+ "question": [
+  "WHAT IS INSIDE",
+  "THE GIANT BALLS?"
+ ],
+ "options": [
+  "Air, to keep the ship afloat",
+  "Drinking water for islands",
+  "Natural gas, chilled to a liquid",
+  "Grain for animal feed"
+ ],
+ "correct": 2,
+ "answer_full": "Natural gas, chilled to a liquid – this is an LNG carrier",
+ "recap": "A giant tanker crossed the ocean with four enormous domes on its deck, each hiding a giant metal ball.",
+ "explain": [
+  "Natural gas is cooled down to minus one hundred sixty-two degrees Celsius. Then it turns into a liquid, and takes up about six hundred times less space.",
+  "Each dome covers a thick aluminium ball. A sphere spreads the stress evenly, so it can hold its freezing cargo safely.",
+  "The ball hangs on a steel skirt around its middle. So when it shrinks in the extreme cold, the ship's hull stays safe."
+ ],
+ "video": "videos/q039-lngcarrier.mp4",
+ "clip_video": "videos/q039-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}

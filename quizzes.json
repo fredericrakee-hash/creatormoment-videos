@@ -682,5 +682,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q039",
+  "num": 39,
+  "topic": "Ships - LNG carrier Moss tanks (giant domes hold natural gas chilled to a liquid at -162 C)",
+  "correct": "C",
+  "video": "videos/q039-lngcarrier.mp4",
+  "quiz_post": {
+   "date": "2026-12-10T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q039-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-11T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
