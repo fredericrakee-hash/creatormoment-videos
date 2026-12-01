@@ -700,5 +700,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q040",
+  "num": 40,
+  "topic": "Everyday engineering - wind turbine with one black blade (helps birds notice the rotor, Smola study)",
+  "correct": "B",
+  "video": "videos/q040-blackblade.mp4",
+  "quiz_post": {
+   "date": "2026-12-11T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q040-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-12T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

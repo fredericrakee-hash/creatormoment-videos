@@ -1,0 +1,30 @@
+{
+ "id": "q040",
+ "num": 40,
+ "topic": "Everyday engineering - wind turbine with one black blade (helps birds notice the rotor, Smola study)",
+ "question": [
+  "WHY IS ONE BLADE",
+  "PAINTED BLACK?"
+ ],
+ "options": [
+  "To melt ice and snow",
+  "So birds can see it",
+  "It's a replacement blade",
+  "To balance the rotor"
+ ],
+ "correct": 1,
+ "answer_full": "So birds can see it – the black blade makes the spinning rotor stand out",
+ "recap": "On a windy island in Norway, four wind turbines got one blade painted black.",
+ "explain": [
+  "When a rotor spins fast, three white blades blur into one smooth disc. Birds of prey like sea eagles often don't notice it in time.",
+  "One black blade breaks up that blur, so the spinning rotor stands out as an obstacle.",
+  "In the study in Norway, the turbines with a black blade killed about seventy percent fewer birds than their white neighbors."
+ ],
+ "video": "videos/q040-blackblade.mp4",
+ "clip_video": "videos/q040-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}
