@@ -1,0 +1,30 @@
+{
+ "id": "q042",
+ "num": 42,
+ "topic": "Aviation - ram air turbine (little propeller that drops out of an airliner's belly for emergency power)",
+ "question": [
+  "WHAT IS THIS LITTLE",
+  "PROPELLER FOR?"
+ ],
+ "options": [
+  "It makes emergency power",
+  "It pushes the plane forward",
+  "It slows the plane down",
+  "It measures the airspeed"
+ ],
+ "correct": 0,
+ "answer_full": "It makes emergency power – it's called a ram air turbine",
+ "recap": "When both engines stop, a little propeller swings out of the airliner's belly.",
+ "explain": [
+  "It's called a ram air turbine. When both engines stop, the rushing air spins it like a little wind turbine.",
+  "It drives a generator and a hydraulic pump, so the pilots keep their most important instruments and can still move the flight controls.",
+  "In 2001, an Air Transat Airbus ran out of fuel over the Atlantic. With its ram air turbine out, it glided for about 120 kilometers and landed safely in the Azores."
+ ],
+ "video": "videos/q042-ramairturbine.mp4",
+ "clip_video": "videos/q042-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}
