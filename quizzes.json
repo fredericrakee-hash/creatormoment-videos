@@ -718,5 +718,41 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q041",
+  "num": 41,
+  "topic": "Cars - sparks under a Formula One car (titanium skid blocks in the plank scrape the road)",
+  "correct": "D",
+  "video": "videos/q041-f1sparks.mp4",
+  "quiz_post": {
+   "date": "2026-12-11T18:00:00+01:00",
+   "metricool_uuid": "-7647377580481757101",
+   "status": "scheduled"
+  },
+  "answer_video": "videos/q041-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-12T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
+ },
+ {
+  "id": "q042",
+  "num": 42,
+  "topic": "Aviation - ram air turbine (little propeller drops out of the belly for emergency power)",
+  "correct": "A",
+  "video": "videos/q042-ramairturbine.mp4",
+  "quiz_post": {
+   "date": "2026-12-12T18:00:00+01:00",
+   "metricool_uuid": "-8688625177699006083",
+   "status": "scheduled"
+  },
+  "answer_video": "videos/q042-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-13T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
