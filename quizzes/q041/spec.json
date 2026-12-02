@@ -1,0 +1,30 @@
+{
+ "id": "q041",
+ "num": 41,
+ "topic": "Cars - sparks under a Formula One car (titanium skid blocks in the plank scrape the road)",
+ "question": [
+  "WHERE DO THESE",
+  "SPARKS COME FROM?"
+ ],
+ "options": [
+  "The brakes overheating",
+  "Burning oil from the engine",
+  "The exhaust spitting fire",
+  "Metal blocks hitting the track"
+ ],
+ "correct": 3,
+ "answer_full": "Metal blocks hitting the track – titanium skid blocks under the car",
+ "recap": "Formula One cars throw showers of sparks at top speed on the straights.",
+ "explain": [
+  "Under every Formula One car runs a long wooden plank, and set into it are small skid blocks made of titanium.",
+  "At top speed, the downforce presses the car so hard toward the road that it bottoms out over bumps, and the titanium scrapes along the asphalt, throwing off white-hot sparks.",
+  "Since 2015 the blocks are made of titanium instead of a heavy metal that could break off and hit someone. Titanium is lighter and safer, and it sparks a lot more."
+ ],
+ "video": "videos/q041-f1sparks.mp4",
+ "clip_video": "videos/q041-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}
