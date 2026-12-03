@@ -1,0 +1,19 @@
+{
+ "id": "q043",
+ "num": 43,
+ "topic": "Everyday engineering - morning glory spillway (giant hole in Lake Berryessa, Monticello Dam)",
+ "question": ["WHAT IS THIS GIANT", "HOLE IN THE LAKE?"],
+ "options": ["An old sunken mine shaft", "A crack from an earthquake", "A safety outlet for floods", "The intake of a power plant"],
+ "correct": 2,
+ "answer_full": "A safety outlet for floods - a morning glory spillway",
+ "recap": "In a lake in California, a giant hole swallowed water nonstop - and in dry years it just sat there, empty.",
+ "explain": [
+  "It's called a morning glory spillway. When the lake is completely full, the extra water spills over its concrete lip and drops straight down the shaft.",
+  "A tunnel carries it through the hillside and releases it into Putah Creek, below the dam. That way, the lake can never pour over the top of the dam itself.",
+  "At full flow, it can swallow about one thousand three hundred seventy cubic meters of water every second. That's like emptying an Olympic swimming pool in under two seconds."
+ ],
+ "video": "videos/q043-gloryhole.mp4",
+ "clip_video": "videos/q043-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}
