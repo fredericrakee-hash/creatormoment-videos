@@ -772,5 +772,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q044",
+  "num": 44,
+  "topic": "Military tech - jet blast deflector (panel tilts up out of a carrier deck behind a launching jet)",
+  "correct": "B",
+  "video": "videos/q044-blastdeflector.mp4",
+  "quiz_post": {
+   "date": "2026-12-13T18:00:00+01:00",
+   "metricool_uuid": "-8449775946083973388",
+   "status": "scheduled"
+  },
+  "answer_video": "videos/q044-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-14T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
