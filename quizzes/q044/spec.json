@@ -1,0 +1,19 @@
+{
+ "id": "q044",
+ "num": 44,
+ "topic": "Military tech - jet blast deflector (panel tilts up out of a carrier deck behind a launching jet)",
+ "question": ["WHAT IS THIS", "PANEL FOR?"],
+ "options": ["It helps push the jet off", "It deflects the scorching blast", "It stops jets from rolling back", "It hides the jet from radar"],
+ "correct": 1,
+ "answer_full": "It deflects the scorching blast - it's a jet blast deflector",
+ "recap": "On an aircraft carrier, a huge steel panel tilted up out of the deck, right behind a fighter jet about to launch.",
+ "explain": [
+  "It's called a jet blast deflector. At full power, a fighter's exhaust can be more than twelve hundred degrees Celsius hot.",
+  "Without the panel, that blast would hit the deck crew and the jets lined up behind. Tilted up, it throws the exhaust upward, away from them.",
+  "All that heat goes into the panel, so seawater from the ship's fire main is pumped through it to cool it. Newer carriers use heat-proof ceramic tiles instead, a bit like the Space Shuttle."
+ ],
+ "video": "videos/q044-blastdeflector.mp4",
+ "clip_video": "videos/q044-clean.mp4",
+ "clip": [8.0, 20.0],
+ "followup": null
+}
