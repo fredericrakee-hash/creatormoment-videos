@@ -754,5 +754,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q043",
+  "num": 43,
+  "topic": "Everyday engineering - morning glory spillway (giant hole in Lake Berryessa, Monticello Dam)",
+  "correct": "C",
+  "video": "videos/q043-gloryhole.mp4",
+  "quiz_post": {
+   "date": "2026-12-13T14:00:00+01:00",
+   "metricool_uuid": "5895747450205130219",
+   "status": "scheduled"
+  },
+  "answer_video": "videos/q043-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-14T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
