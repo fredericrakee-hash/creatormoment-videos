@@ -808,5 +808,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q046",
+  "num": 46,
+  "topic": "Space - Space Shuttle external tank is orange (bare foam insulation, white paint dropped after 2 flights)",
+  "correct": "A",
+  "video": "videos/q046-orangetank.mp4",
+  "quiz_post": {
+   "date": "2026-12-15T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q046-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-16T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

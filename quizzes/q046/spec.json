@@ -1,0 +1,19 @@
+{
+ "id": "q046",
+ "num": 46,
+ "topic": "Space - Space Shuttle external tank is orange (bare foam insulation, white paint dropped after 2 flights)",
+ "question": ["WHY IS THIS GIANT", "TANK ORANGE?"],
+ "options": ["It's simply not painted", "So cameras can track it", "Orange keeps the fuel cold", "To warn ships where it falls"],
+ "correct": 0,
+ "answer_full": "It's simply not painted. The orange is the bare foam insulation",
+ "recap": "The Space Shuttle's giant external tank was white on its first two flights, and orange ever after.",
+ "explain": [
+  "The orange is the natural color of the foam insulation sprayed all over the tank. It keeps the super-cold propellant from boiling off, and stops ice from forming on the outside.",
+  "On the first two flights, the foam got a coat of white paint, to protect it from sunlight on the pad. But that paint weighed about 270 kilograms.",
+  "Engineers decided the paint wasn't worth it, so from the third flight on, the foam was left bare. Every kilogram saved meant more cargo the shuttle could carry into orbit."
+ ],
+ "video": "videos/q046-orangetank.mp4",
+ "clip_video": "videos/q046-clean.mp4",
+ "clip": [0.0, 11.4],
+ "followup": null
+}
