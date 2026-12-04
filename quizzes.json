@@ -799,8 +799,8 @@
   "video": "videos/q045-wirecutter.mp4",
   "quiz_post": {
    "date": "2026-12-14T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-2314947847884616558",
+   "status": "scheduled"
   },
   "answer_video": "videos/q045-answer.mp4",
   "answer_post": {
