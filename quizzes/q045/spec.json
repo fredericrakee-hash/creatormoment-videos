@@ -1,0 +1,19 @@
+{
+ "id": "q045",
+ "num": 45,
+ "topic": "Military tech - helicopter wire strike protection system (jagged blades above and below the cockpit)",
+ "question": ["WHAT ARE THESE", "BLADES FOR?"],
+ "options": ["They're radio antennas", "They're lightning rods", "They stop bird strikes", "They cut through wires"],
+ "correct": 3,
+ "answer_full": "They cut through wires - it's called a wire strike protection system",
+ "recap": "A military helicopter raced low over the treetops, with jagged metal blades above and below its cockpit.",
+ "explain": [
+  "It's called a wire strike protection system. Flying this low, a helicopter can run into power lines and cables that are almost invisible from the cockpit.",
+  "If a wire hits the nose, the bar on the windshield guides it up or down into one of the blades, and they slice through it like giant scissors.",
+  "In the late seventies, wire strikes caused about one in six US Army aviation deaths. Once the whole fleet had these cutters, the Army went from 1996 to 2002 without a single deadly wire strike."
+ ],
+ "video": "videos/q045-wirecutter.mp4",
+ "clip_video": "videos/q045-clean.mp4",
+ "clip": [7.0, 19.0],
+ "followup": null
+}

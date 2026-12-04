@@ -790,5 +790,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q045",
+  "num": 45,
+  "topic": "Military tech - helicopter wire strike protection system (jagged blades above and below the cockpit)",
+  "correct": "D",
+  "video": "videos/q045-wirecutter.mp4",
+  "quiz_post": {
+   "date": "2026-12-14T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q045-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-15T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
