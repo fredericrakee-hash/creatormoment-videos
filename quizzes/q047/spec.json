@@ -1,0 +1,19 @@
+{
+ "id": "q047",
+ "num": 47,
+ "topic": "Aviation - airliner tires are filled with nitrogen (no oxygen to feed a fire from overheated brakes, dry gas keeps pressure steady)",
+ "question": ["WHAT GAS IS INSIDE", "AIRLINER TIRES?"],
+ "options": ["Helium, to save weight", "Pure oxygen", "Nitrogen", "Carbon dioxide"],
+ "correct": 2,
+ "answer_full": "Nitrogen. Dry nitrogen, not normal air",
+ "recap": "A jumbo jet landed in a puff of tire smoke, its brakes glowed red-hot, and mechanics filled the tires from special gas bottles.",
+ "explain": [
+  "Normal air is about one fifth oxygen, and it can hold moisture. Dry nitrogen has neither.",
+  "After a hard stop, red-hot brakes can make the rubber give off flammable gases. With oxygen inside the tire, they can ignite, and the tire can explode. With nitrogen, there's nothing to burn with.",
+  "And because it's dry, the pressure stays steadier, from minus fifty degrees at cruising altitude to a hot runway."
+ ],
+ "video": "videos/q047-nitrogentires.mp4",
+ "clip_video": "videos/q047-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}

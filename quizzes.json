@@ -828,6 +828,24 @@
   }
  },
  {
+  "id": "q047",
+  "num": 47,
+  "topic": "Aviation - airliner tires are filled with nitrogen (no oxygen to feed a fire from overheated brakes, dry gas keeps pressure steady)",
+  "correct": "C",
+  "video": "videos/q047-nitrogentires.mp4",
+  "quiz_post": {
+   "date": "2026-12-15T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q047-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-16T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
+ },
+ {
   "id": "q048",
   "num": 48,
   "topic": "Ships - bow thruster (propeller in a sideways tunnel through the hull pushes the front of a ferry sideways for docking)",
@@ -835,8 +853,8 @@
   "video": "videos/q048-bowthruster.mp4",
   "quiz_post": {
    "date": "2026-12-16T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-51024800568032627",
+   "status": "scheduled"
   },
   "answer_video": "videos/q048-answer.mp4",
   "answer_post": {
