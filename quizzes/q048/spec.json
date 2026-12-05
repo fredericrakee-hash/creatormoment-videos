@@ -1,0 +1,19 @@
+{
+ "id": "q048",
+ "num": 48,
+ "topic": "Ships - bow thruster (propeller in a sideways tunnel through the hull pushes the front of a ferry sideways for docking)",
+ "question": ["WHAT PUSHES THE", "SHIP SIDEWAYS?"],
+ "options": ["The rudder, turned all the way", "A propeller in a sideways tunnel", "Water pumped out of its tanks", "Magnets in the quay wall"],
+ "correct": 1,
+ "answer_full": "A propeller in a sideways tunnel. It's called a bow thruster",
+ "recap": "A giant ferry slid sideways toward the quay, with no tugboat anywhere, while the water next to its front was churning.",
+ "explain": [
+  "Near the front, below the waterline, a tunnel runs straight through the hull from one side to the other. Inside it sits a propeller.",
+  "When it spins, it shoots water out of one side, and the front of the ship is pushed the other way. Reverse it, and the ship moves the opposite way.",
+  "It's called a bow thruster. It works best at low speed, so it's perfect for docking without tugboats. Many ships have one at the back too."
+ ],
+ "video": "videos/q048-bowthruster.mp4",
+ "clip_video": "videos/q048-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}

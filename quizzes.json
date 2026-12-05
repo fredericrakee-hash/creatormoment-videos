@@ -826,5 +826,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q048",
+  "num": 48,
+  "topic": "Ships - bow thruster (propeller in a sideways tunnel through the hull pushes the front of a ferry sideways for docking)",
+  "correct": "B",
+  "video": "videos/q048-bowthruster.mp4",
+  "quiz_post": {
+   "date": "2026-12-16T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q048-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-17T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
