@@ -835,8 +835,8 @@
   "video": "videos/q047-nitrogentires.mp4",
   "quiz_post": {
    "date": "2026-12-15T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-7120629428183872124",
+   "status": "scheduled"
   },
   "answer_video": "videos/q047-answer.mp4",
   "answer_post": {
