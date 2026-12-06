@@ -1,0 +1,19 @@
+{
+ "id": "q050",
+ "num": 50,
+ "topic": "Everyday engineering - why manhole covers are round (a round lid can't fall through its own opening)",
+ "question": ["WHY ARE THESE", "LIDS ROUND?"],
+ "options": ["So it can't fall into the hole", "So tires don't skid on it", "So rainwater drains away", "Because it's easier to paint"],
+ "correct": 0,
+ "answer_full": "So it can't fall into the hole. A circle is the same width in every direction",
+ "recap": "Under city streets lie heavy cast-iron lids, and in cities like New York or Tokyo, almost all of them are round.",
+ "explain": [
+  "The lid rests on a small ledge inside its frame, so the opening underneath is a little narrower than the lid itself.",
+  "A square lid can slip through if you turn it diagonally, because the diagonal is longer than its sides. A circle is the same width in every direction, so however you turn it, it can never drop down the shaft.",
+  "And there's a bonus: a round lid fits back in any way round, and workers can roll it instead of carrying it."
+ ],
+ "video": "videos/q050-manhole.mp4",
+ "clip_video": "videos/q050-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}

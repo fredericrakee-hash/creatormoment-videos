@@ -880,5 +880,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q050",
+  "num": 50,
+  "topic": "Everyday engineering - why manhole covers are round (a round lid can't fall through its own opening)",
+  "correct": "A",
+  "video": "videos/q050-manhole.mp4",
+  "quiz_post": {
+   "date": "2026-12-17T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q050-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-18T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
