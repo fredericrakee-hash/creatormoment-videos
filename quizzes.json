@@ -862,5 +862,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q049",
+  "num": 49,
+  "topic": "Trains - tilting train (Pendolino carriages lean into bends so they can take curves faster)",
+  "correct": "D",
+  "video": "videos/q049-tiltingtrain.mp4",
+  "quiz_post": {
+   "date": "2026-12-17T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q049-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-18T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

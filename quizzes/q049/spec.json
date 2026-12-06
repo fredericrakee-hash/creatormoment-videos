@@ -1,0 +1,19 @@
+{
+ "id": "q049",
+ "num": 49,
+ "topic": "Trains - tilting train (Pendolino carriages lean into bends so they can take curves faster)",
+ "question": ["WHY DOES THIS TRAIN", "LEAN INTO THE BEND?"],
+ "options": ["To stop it from tipping over", "To help it brake", "To save electricity", "So it can take curves faster"],
+ "correct": 3,
+ "answer_full": "So it can take curves faster. It's called a tilting train",
+ "recap": "A high-speed train raced into a bend, and every single carriage leaned over to the inside, by up to eight degrees.",
+ "explain": [
+  "In a bend, everyone on board gets pushed toward the outside. On a normal train, that push limits how fast it can go round a bend before drinks slide and people stumble.",
+  "Leaning the carriages to the inside cancels most of that sideways push, so passengers barely feel the bend, even at higher speed.",
+  "That way, tilting trains can take the same old curves up to about a third faster, without building a new railway. It doesn't stop the train from tipping over, though: the wheels and rails still set the safety limit."
+ ],
+ "video": "videos/q049-tiltingtrain.mp4",
+ "clip_video": "videos/q049-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}
