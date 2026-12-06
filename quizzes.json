@@ -871,8 +871,8 @@
   "video": "videos/q049-tiltingtrain.mp4",
   "quiz_post": {
    "date": "2026-12-17T14:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-6473857223158642172",
+   "status": "scheduled"
   },
   "answer_video": "videos/q049-answer.mp4",
   "answer_post": {
