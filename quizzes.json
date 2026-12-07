@@ -916,5 +916,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q052",
+  "num": 52,
+  "topic": "Trucks - lift axle (a trailer axle is raised off the road when the truck is light and lowered to spread a heavy load)",
+  "correct": "B",
+  "video": "videos/q052-liftaxle.mp4",
+  "quiz_post": {
+   "date": "2026-12-19T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q052-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-20T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

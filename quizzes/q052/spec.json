@@ -1,0 +1,19 @@
+{
+ "id": "q052",
+ "num": 52,
+ "topic": "Trucks - lift axle (a trailer axle is raised off the road when the truck is light and lowered to spread a heavy load)",
+ "question": ["WHY DO THESE WHEELS", "HANG IN THE AIR?"],
+ "options": ["They're spare wheels for a flat", "They're only needed with a heavy load", "They're extra brakes for steep hills", "For more grip on snow and ice"],
+ "correct": 1,
+ "answer_full": "They're only needed with a heavy load. It's called a lift axle",
+ "recap": "A semi truck drove down a country road with one set of trailer wheels hanging in the air.",
+ "explain": [
+  "When the truck is loaded, the extra wheels come down and spread the weight over more axles, so no single axle carries more than the law allows.",
+  "But with a light load, they aren't needed. Raised up, those tires don't wear out, and there's less rolling resistance, which can save a little fuel.",
+  "And with fewer wheels on the road, the truck turns more easily, because the tires don't scrub sideways in tight corners."
+ ],
+ "video": "videos/q052-liftaxle.mp4",
+ "clip_video": "videos/q052-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}
