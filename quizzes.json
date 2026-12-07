@@ -898,5 +898,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q051",
+  "num": 51,
+  "topic": "Military aviation - shock diamonds (glowing rings in a fighter jet's afterburner flame are standing shock waves)",
+  "correct": "C",
+  "video": "videos/q051-shockdiamonds.mp4",
+  "quiz_post": {
+   "date": "2026-12-18T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q051-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-19T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

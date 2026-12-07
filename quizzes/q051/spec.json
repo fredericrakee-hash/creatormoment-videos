@@ -1,0 +1,19 @@
+{
+ "id": "q051",
+ "num": 51,
+ "topic": "Military aviation - shock diamonds (glowing rings in a fighter jet's afterburner flame are standing shock waves)",
+ "question": ["WHAT ARE THESE", "GLOWING RINGS?"],
+ "options": ["Pulses of fuel being injected", "Reflections of the runway lights", "Shock waves in the exhaust", "Sparks from the turbine blades"],
+ "correct": 2,
+ "answer_full": "Shock waves in the exhaust. They're called shock diamonds",
+ "recap": "A fighter jet went to full afterburner, and inside its flames, a row of glowing rings appeared.",
+ "explain": [
+  "The hot gas shoots out of the nozzle faster than sound, and its pressure doesn't match the pressure of the air around it.",
+  "So the outside air squeezes the jet, it springs back out, and gets squeezed again, over and over. Every squeeze creates a shock wave that stands still in the flame.",
+  "Inside each shock, the gas is suddenly compressed and heated, so leftover fuel lights up and glows. That's why they're called shock diamonds, or Mach diamonds."
+ ],
+ "video": "videos/q051-shockdiamonds.mp4",
+ "clip_video": "videos/q051-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}
