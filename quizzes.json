@@ -925,8 +925,8 @@
   "video": "videos/q052-liftaxle.mp4",
   "quiz_post": {
    "date": "2026-12-19T14:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "3526259958801580418",
+   "status": "scheduled"
   },
   "answer_video": "videos/q052-answer.mp4",
   "answer_post": {
