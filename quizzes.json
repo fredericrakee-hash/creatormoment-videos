@@ -907,8 +907,8 @@
   "video": "videos/q051-shockdiamonds.mp4",
   "quiz_post": {
    "date": "2026-12-18T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "7696401246684466508",
+   "status": "scheduled"
   },
   "answer_video": "videos/q051-answer.mp4",
   "answer_post": {
