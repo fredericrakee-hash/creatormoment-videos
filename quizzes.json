@@ -961,8 +961,8 @@
   "video": "videos/q054-dazzle.mp4",
   "quiz_post": {
    "date": "2026-12-20T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "7368978922931373958",
+   "status": "scheduled"
   },
   "answer_video": "videos/q054-answer.mp4",
   "answer_post": {
