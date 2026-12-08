@@ -934,5 +934,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q053",
+  "num": 53,
+  "topic": "Everyday engineering - helical strakes (spiral fins on a steel chimney break up the whirls in the wind so it doesn't start to sway)",
+  "correct": "D",
+  "video": "videos/q053-strakes.mp4",
+  "quiz_post": {
+   "date": "2026-12-19T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q053-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-20T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

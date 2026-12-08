@@ -1,0 +1,19 @@
+{
+ "id": "q053",
+ "num": 53,
+ "topic": "Everyday engineering - helical strakes (spiral fins on a steel chimney break up the whirls in the wind so it doesn't start to sway)",
+ "question": ["WHAT ARE THESE", "SPIRAL FINS FOR?"],
+ "options": ["A ladder for repair crews", "They cool down the hot smoke", "They make the smoke rise higher", "They stop it from swaying"],
+ "correct": 3,
+ "answer_full": "They stop it from swaying. They're called helical strakes",
+ "recap": "A tall steel chimney had three spiral fins winding around its top third.",
+ "explain": [
+  "When wind blows past a round chimney, little whirls of air break off behind it, first on one side, then on the other, and every whirl gives the chimney a small push.",
+  "If those pushes match the rhythm the chimney naturally swings at, they add up, and a thin steel chimney can start to swing so violently that it gets damaged.",
+  "The spiral fins, called helical strakes, make the whirls break off at a different point at every height. They fall out of step, and the pushes cancel out. A heavy concrete chimney is stiff enough to shrug them off."
+ ],
+ "video": "videos/q053-strakes.mp4",
+ "clip_video": "videos/q053-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}
