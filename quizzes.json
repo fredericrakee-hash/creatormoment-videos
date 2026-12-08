@@ -943,8 +943,8 @@
   "video": "videos/q053-strakes.mp4",
   "quiz_post": {
    "date": "2026-12-19T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "2408300045331219803",
+   "status": "scheduled"
   },
   "answer_video": "videos/q053-answer.mp4",
   "answer_post": {
