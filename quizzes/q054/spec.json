@@ -1,0 +1,19 @@
+{
+ "id": "q054",
+ "num": 54,
+ "topic": "Ships / military history - dazzle camouflage (wild stripes on WWI ships made it hard for U-boats to judge course and speed)",
+ "question": ["WHY WERE SHIPS", "PAINTED LIKE THIS?"],
+ "options": ["To confuse the enemy's aim", "To scare enemy sailors", "To cover up rust and dirt", "So their own planes could spot them"],
+ "correct": 0,
+ "answer_full": "To confuse the enemy's aim. It's called dazzle camouflage",
+ "recap": "In 1918, a cargo ship crossed the Atlantic covered in wild black, white and blue stripes.",
+ "explain": [
+  "To hit a moving ship, a U-boat commander had to judge its speed and heading through a periscope, in just a few seconds, and fire the torpedo at where the ship was going to be.",
+  "The clashing stripes broke up the ship's shape, so it was hard to tell where the bow was, which way it was heading, or how fast it was going.",
+  "A guess that was off by just a few degrees meant a miss. Whether it really worked is still debated, but crews felt safer, and insurers even lowered their prices."
+ ],
+ "video": "videos/q054-dazzle.mp4",
+ "clip_video": "videos/q054-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}

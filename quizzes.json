@@ -952,5 +952,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q054",
+  "num": 54,
+  "topic": "Ships / military history - dazzle camouflage (wild stripes on WWI ships made it hard for U-boats to judge course and speed)",
+  "correct": "A",
+  "video": "videos/q054-dazzle.mp4",
+  "quiz_post": {
+   "date": "2026-12-20T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q054-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-21T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
