@@ -997,8 +997,8 @@
   "video": "videos/q056-deicing.mp4",
   "quiz_post": {
    "date": "2026-12-21T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "4876824521372419960",
+   "status": "scheduled"
   },
   "answer_video": "videos/q056-answer.mp4",
   "answer_post": {
