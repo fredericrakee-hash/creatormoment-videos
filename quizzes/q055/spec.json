@@ -1,0 +1,19 @@
+{
+ "id": "q055",
+ "num": 55,
+ "topic": "Trains - catenary tensioning weights (stacks of discs on a pulley keep the overhead wire taut in heat and cold)",
+ "question": ["WHAT ARE THESE", "WEIGHTS FOR?"],
+ "options": ["To stop the mast from tipping over", "To ground lightning strikes", "To keep the cable taut", "To weigh the passing trains"],
+ "correct": 2,
+ "answer_full": "To keep the cable taut. They're called tensioning weights",
+ "recap": "On electric railway lines, some masts carry a big wheel with a heavy stack of discs hanging from it.",
+ "explain": [
+  "The copper wire gets longer when it's hot and shorter when it's cold. Over a stretch of up to two kilometers, that adds up.",
+  "The weights pull on the end of the wire through the wheel. In summer they sink and take up the extra length. In winter they rise again.",
+  "So the wire stays at the same tension, around ten kilonewtons, all year. Without the weights, it would sag in the heat, and at high speed the pantograph could lose contact."
+ ],
+ "video": "videos/q055-tensionweights.mp4",
+ "clip_video": "videos/q055-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}
