@@ -661,8 +661,8 @@
   "answer_video": "videos/q037-answer.mp4",
   "answer_post": {
    "date": "2026-12-10T10:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-6284678204568550396",
+   "status": "scheduled"
   }
  },
  {
@@ -679,8 +679,8 @@
   "answer_video": "videos/q038-answer.mp4",
   "answer_post": {
    "date": "2026-12-10T14:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-3938115889046074274",
+   "status": "scheduled"
   }
  },
  {
