@@ -988,5 +988,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q056",
+  "num": 56,
+  "topic": "Aviation - de-icing (planes are sprayed with hot orange glycol fluid before winter takeoffs, green anti-icing fluid buys time)",
+  "correct": "B",
+  "video": "videos/q056-deicing.mp4",
+  "quiz_post": {
+   "date": "2026-12-21T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q056-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-22T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

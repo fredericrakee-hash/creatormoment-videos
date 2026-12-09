@@ -1,0 +1,19 @@
+{
+ "id": "q056",
+ "num": 56,
+ "topic": "Aviation - de-icing (planes are sprayed with hot orange glycol fluid before winter takeoffs, green anti-icing fluid buys time)",
+ "question": ["WHAT IS THIS", "ORANGE LIQUID FOR?"],
+ "options": ["To wash off salt and dirt", "To melt the ice", "To protect the paint from the cold", "To cool down the brakes"],
+ "correct": 1,
+ "answer_full": "To melt the ice. It's de-icing fluid",
+ "recap": "On cold winter mornings, trucks with long arms spray airliners with a hot, bright orange liquid before takeoff.",
+ "explain": [
+  "It's de-icing fluid: glycol mixed with water, dyed orange and sprayed hot, to melt off snow, ice and frost.",
+  "Even a thin layer of frost makes the wings rough. That disturbs the airflow, so the wings make less lift, and the plane might not take off safely.",
+  "The green fluid is thicker. It clings to the wings and stops new ice from forming, but only for a limited time. That's why the pilots have to take off soon."
+ ],
+ "video": "videos/q056-deicing.mp4",
+ "clip_video": "videos/q056-clean.mp4",
+ "clip": [0.0, 12.0],
+ "followup": null
+}
