@@ -1015,8 +1015,8 @@
   "video": "videos/q057-holddown.mp4",
   "quiz_post": {
    "date": "2026-12-22T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "7896209136898559402",
+   "status": "scheduled"
   },
   "answer_video": "videos/q057-answer.mp4",
   "answer_post": {
@@ -1033,8 +1033,8 @@
   "video": "videos/q058-rotorsails.mp4",
   "quiz_post": {
    "date": "2026-12-23T14:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-5243261187166223259",
+   "status": "scheduled"
   },
   "answer_video": "videos/q058-answer.mp4",
   "answer_post": {
