@@ -1,0 +1,19 @@
+{
+ "id": "q058",
+ "num": 58,
+ "topic": "Ships - rotor sails / Flettner rotors (spinning towers on a tanker use the Magnus effect to turn wind into forward thrust)",
+ "question": ["WHAT ARE THESE", "TOWERS FOR?"],
+ "options": ["They work like sails", "They clean the exhaust smoke", "They stop the ship from rolling", "They make power for the ship"],
+ "correct": 0,
+ "answer_full": "They work like sails – these are rotor sails",
+ "recap": "An oil tanker crossed the ocean with two giant white towers on its deck, spinning round and round.",
+ "explain": [
+  "These are rotor sails. When the wind blows across a spinning cylinder, the air flows faster on one side than on the other.",
+  "That creates a pressure difference, and the tower gets pushed sideways to the wind. It's called the Magnus effect, and it moves the ship forward.",
+  "An electric motor spins the tower, but the push it gets is much stronger. On the Maersk Pelican, two rotors cut fuel use by about eight percent."
+ ],
+ "video": "videos/q058-rotorsails.mp4",
+ "clip_video": "videos/q058-clean.mp4",
+ "clip": [7.8, 19.8],
+ "followup": null
+}

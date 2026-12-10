@@ -1,0 +1,19 @@
+{
+ "id": "q057",
+ "num": 57,
+ "topic": "Space - rocket hold-down clamps (engines ignite ~3 s before liftoff, computers check full thrust before the clamps release)",
+ "question": ["WHY IS IT", "HELD DOWN?"],
+ "options": ["So the wind can't tip it over", "To burn off some extra weight", "To let the tower swing away", "To make sure everything works"],
+ "correct": 3,
+ "answer_full": "To make sure everything works – the engines are checked before the clamps let go",
+ "recap": "Nine engines roared to life, but steel clamps held the rocket on the pad until the very last moment.",
+ "explain": [
+  "While the clamps hold the rocket down, computers check all nine engines. They have to reach full, steady thrust within a few seconds.",
+  "Only if everything looks right do the clamps let go. Once a rocket leaves the pad, there's no stopping it. But on the pad, it can still be shut down safely.",
+  "That's exactly what happened on Falcon 9 countdowns in 2013 and 2020. The computers spotted a problem, shut the engines down, and the rocket stayed on the ground."
+ ],
+ "video": "videos/q057-holddown.mp4",
+ "clip_video": "videos/q057-clean.mp4",
+ "clip": [8.3, 20.3],
+ "followup": null
+}

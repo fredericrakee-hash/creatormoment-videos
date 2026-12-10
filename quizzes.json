@@ -1006,5 +1006,41 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q057",
+  "num": 57,
+  "topic": "Space - rocket hold-down clamps (engines ignite ~3 s before liftoff, computers check full thrust before the clamps release)",
+  "correct": "D",
+  "video": "videos/q057-holddown.mp4",
+  "quiz_post": {
+   "date": "2026-12-22T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q057-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-23T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
+ },
+ {
+  "id": "q058",
+  "num": 58,
+  "topic": "Ships - rotor sails / Flettner rotors (spinning towers on a tanker use the Magnus effect to turn wind into forward thrust)",
+  "correct": "A",
+  "video": "videos/q058-rotorsails.mp4",
+  "quiz_post": {
+   "date": "2026-12-23T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q058-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-24T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
