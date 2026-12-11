@@ -1,0 +1,19 @@
+{
+ "id": "q060",
+ "num": 60,
+ "topic": "Cars - rubber hairs on new tires (vent spews: rubber that squeezed into the mold's air vent holes during curing)",
+ "question": ["WHERE DO THESE", "HAIRS COME FROM?"],
+ "options": ["They give grip on wet roads", "Leftovers from the mold", "Melted dust from the road", "Signs of tire wear"],
+ "correct": 1,
+ "answer_full": "Leftovers from the mold – they're called vent spews",
+ "recap": "A brand-new tire rolled across a tire shop, covered in tiny rubber hairs.",
+ "explain": [
+  "A tire is made in a hot steel mold. Heat and pressure push the soft rubber into every corner of it.",
+  "The air trapped inside has to get out, so the mold has lots of tiny vent holes. Some rubber squeezes into them too, and hardens there.",
+  "These little hairs are called vent spews. They don't help or hurt the tire, and over time they simply wear off."
+ ],
+ "video": "videos/q060-tirehairs.mp4",
+ "clip_video": "videos/q060-clean.mp4",
+ "clip": [6.2, 18.2],
+ "followup": null
+}

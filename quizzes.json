@@ -1060,5 +1060,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q060",
+  "num": 60,
+  "topic": "Cars - rubber hairs on new tires (vent spews: rubber that squeezed into the mold's air vent holes during curing)",
+  "correct": "B",
+  "video": "videos/q060-tirehairs.mp4",
+  "quiz_post": {
+   "date": "2026-12-24T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q060-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-25T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
