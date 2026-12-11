@@ -1042,5 +1042,23 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q059",
+  "num": 59,
+  "topic": "Military tech - explosive reactive armour (ERA bricks on a tank: an explosive layer between steel plates breaks up the jet of an anti-tank warhead)",
+  "correct": "C",
+  "video": "videos/q059-reactivearmor.mp4",
+  "quiz_post": {
+   "date": "2026-12-23T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  },
+  "answer_video": "videos/q059-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-24T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]

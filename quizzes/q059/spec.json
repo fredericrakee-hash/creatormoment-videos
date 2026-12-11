@@ -1,0 +1,19 @@
+{
+ "id": "q059",
+ "num": 59,
+ "topic": "Military tech - explosive reactive armour (ERA bricks on a tank: an explosive layer between steel plates breaks up the jet of an anti-tank warhead)",
+ "question": ["WHAT'S INSIDE", "THESE BOXES?"],
+ "options": ["Sand, to stop bullets", "Spare parts for the tracks", "A layer of explosive", "Gel that hides the heat"],
+ "correct": 2,
+ "answer_full": "A layer of explosive – this is explosive reactive armor",
+ "recap": "A main battle tank rolled across a training ground, covered in dozens of small, flat boxes.",
+ "explain": [
+  "These boxes are explosive reactive armor. Inside each one, a thin layer of explosive sits between two steel plates.",
+  "When an anti-tank rocket hits, its warhead fires a thin, super-fast jet of metal. The box goes off, and its plates fly outward, right into that jet.",
+  "That breaks up the jet before it reaches the real armor. Each box only works once, so after a hit, the crew simply bolts on a new one."
+ ],
+ "video": "videos/q059-reactivearmor.mp4",
+ "clip_video": "videos/q059-clean.mp4",
+ "clip": [5.6, 17.6],
+ "followup": null
+}
