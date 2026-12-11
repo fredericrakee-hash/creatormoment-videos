@@ -1069,8 +1069,8 @@
   "video": "videos/q060-tirehairs.mp4",
   "quiz_post": {
    "date": "2026-12-24T18:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "-4166223404419497124",
+   "status": "scheduled"
   },
   "answer_video": "videos/q060-answer.mp4",
   "answer_post": {
