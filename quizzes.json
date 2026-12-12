@@ -751,8 +751,8 @@
   "answer_video": "videos/q042-answer.mp4",
   "answer_post": {
    "date": "2026-12-13T10:00:00+01:00",
-   "metricool_uuid": null,
-   "status": "pending"
+   "metricool_uuid": "5133477548951881213",
+   "status": "scheduled"
   }
  },
  {
