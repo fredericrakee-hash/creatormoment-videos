@@ -1,0 +1,30 @@
+{
+ "id": "q062",
+ "num": 62,
+ "topic": "Military aviation - gold-tinted fighter canopy (thin conductive film that stops radar waves entering the cockpit)",
+ "question": [
+  "WHY IS THIS",
+  "CANOPY GOLD?"
+ ],
+ "options": [
+  "To stop radar waves",
+  "So wingmen can spot each other",
+  "It shows the pilot's rank",
+  "It makes the glass stronger"
+ ],
+ "correct": 0,
+ "answer_full": "To stop radar waves – it's a thin conductive metal film",
+ "recap": "Two F-22 Raptors flew over the desert, with a canopy that shines like gold.",
+ "explain": [
+  "The tint is an ultra-thin film of metal, like indium tin oxide or gold. Light passes through it, but because it conducts electricity, radar waves bounce off.",
+  "Without it, radar would shine straight into the cockpit, and the pilot's helmet, the seat and the instruments would reflect it back like a mirror.",
+  "So the golden film works together with the jet's stealth shape, and makes it much harder to spot on enemy radar."
+ ],
+ "video": "videos/q062-goldcanopy.mp4",
+ "clip_video": "videos/q062-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}
