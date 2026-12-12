@@ -1078,5 +1078,41 @@
    "metricool_uuid": null,
    "status": "pending"
   }
+ },
+ {
+  "id": "q061",
+  "num": 61,
+  "topic": "Space - reentry radio blackout (plasma around a returning capsule blocks radio signals)",
+  "correct": "D",
+  "video": "videos/q061-blackout.mp4",
+  "quiz_post": {
+   "date": "2026-12-25T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "in_progress"
+  },
+  "answer_video": "videos/q061-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-26T10:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
+ },
+ {
+  "id": "q062",
+  "num": 62,
+  "topic": "Military aviation - gold-tinted fighter canopy (thin conductive film that stops radar waves entering the cockpit)",
+  "correct": "A",
+  "video": "videos/q062-goldcanopy.mp4",
+  "quiz_post": {
+   "date": "2026-12-25T18:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "in_progress"
+  },
+  "answer_video": "videos/q062-answer.mp4",
+  "answer_post": {
+   "date": "2026-12-26T14:00:00+01:00",
+   "metricool_uuid": null,
+   "status": "pending"
+  }
  }
 ]
