@@ -1,0 +1,30 @@
+{
+ "id": "q061",
+ "num": 61,
+ "topic": "Space - reentry radio blackout (plasma around a returning capsule blocks radio signals)",
+ "question": [
+  "WHY DOES THE RADIO",
+  "GO SILENT?"
+ ],
+ "options": [
+  "The crew switches the radio off",
+  "The antennas burn away",
+  "It's too far from Earth",
+  "Charged gas blocks the signal"
+ ],
+ "correct": 3,
+ "answer_full": "Charged gas blocks the signal – it's called the reentry blackout",
+ "recap": "A capsule coming home from the Moon was wrapped in fire, and mission control lost all contact with the crew.",
+ "explain": [
+  "At almost 40,000 kilometers an hour, the air in front of the capsule gets so hot that its atoms are torn apart. The result is an electrically charged gas, called plasma.",
+  "This plasma wraps around the whole capsule, and it reflects and swallows radio waves. So no message can get in or out.",
+  "Once the capsule has slowed down and the air cools, the plasma disappears and the voices come back. That's why every return from the Moon has a planned blackout of a few minutes."
+ ],
+ "video": "videos/q061-blackout.mp4",
+ "clip_video": "videos/q061-clean.mp4",
+ "clip": [
+  0.0,
+  12.0
+ ],
+ "followup": null
+}
